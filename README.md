@@ -21,6 +21,8 @@ The goal is to transform Gemini into a custom Game Master (GM). Instead of givin
 
 ## 3. Features
 
+![interface](assets/capture.png)
+
 - **AI-Powered Content Generation:** Uses structured prompts (via `prompts.yaml`) to generate rich and varied content with Gemini.
 - **Automatic Schema Creation:** The database structure is created automatically from SQLAlchemy models.
 - **Session Management:** Saves and resumes conversation history with Gemini for continuous generation sessions.
