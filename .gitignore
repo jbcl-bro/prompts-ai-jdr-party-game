@@ -1,0 +1,35 @@
+# Fichiers de configuration
+config.ini
+*.sql
+
+
+
+# Fichiers de session
+.sessions/
+
+# Fichiers de sortie générés
+output.tab
+
+# Environnement virtuel et cache Python
+.venv/
+__pycache__/*
+__pycache__/
+*.pyc
+
+# Fichiers d'export et de manipulation des tables
+export_*.sql
+truncate_configuration.sql
+create_database.sql
+
+prompts.yaml
+
+# Gemini
+GEMINI.md
+
+# Functions Keepass
+functions.py
+
+#
+trash/*
+backups/*
+

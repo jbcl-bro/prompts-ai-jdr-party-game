@@ -1,0 +1,23 @@
+[project]
+name = "gen-prompt-wbdd"
+version = "0.9.0"
+description = "An application that generates narrative role-playing game sessions, with Artificial Intelligence serving as the Game Master."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-generativeai",
+    "sqlalchemy",
+    "mysql-connector-python",
+    "sqlalchemy-utils",
+    "pyyaml",
+    "streamlit>=1.51.0",
+    "pymysql>=1.1.2",
+    "weasyprint>=66.0",
+    "argparse",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipdb",
+]
+
