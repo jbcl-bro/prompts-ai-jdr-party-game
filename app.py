@@ -18,13 +18,17 @@ try:
         SuccessCriterion,
         SpecificConstraint
     )
-    from functions import get_info_from_keepass
     from scenario_template import display_scenario_template
     from localization import get_translator, DEFAULT_LANGUAGE
 except ImportError as e:
     st.error(f"Erreur d'importation : {e}")
     st.error("Veuillez vous assurer que les fichiers 'classes.py', 'functions.py', 'scenario_template.py' et 'localization.py' sont présents.")
     st.stop()
+
+try:
+    from functions import get_info_from_keepass
+except:
+    pass
 
 # --- Language Selection ---
 if 'language' not in st.session_state:
